@@ -1,0 +1,10 @@
+TC1_AllNegative: Expected=-2, Result=-2 -> PASS ✅
+TC2_AllPositive: Expected=9, Result=9 -> PASS ✅
+TC3_Mix: Expected=6, Result=6 -> PASS ✅
+TC4_SingleElement: Expected=7, Result=7 -> PASS ✅
+BVA1: Expected=-1000000, Result=-1000000 -> PASS ✅
+BVA2: Expected=1000000, Result=1000000 -> PASS ✅
+BVA3: Expected=-1000000, Result=-1000000 -> PASS ✅
+BVA4: Expected=2000000, Result=2000000 -> PASS ✅
+BVA5_LongOnes: Expected=100000, Result=100000 -> PASS ✅
+BVA6_LongNegOnes: Expected=-1, Result=-1 -> PASS ✅
